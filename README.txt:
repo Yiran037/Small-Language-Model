@@ -1,0 +1,25 @@
+SMALL LANGUAGE MODEL - CRICKET EDITION
+
+Files:
+main.cpp - C++ source code
+corpus.txt - cricket-themed training text
+README.txt - instructions and sources
+
+Compile in a terminal from this folder:
+g++ -std=c++11 -Wall -Wextra main.cpp -o language_model
+
+Run on Windows: .\language_model.exe
+Run on Linux/macOS: ./language_model
+Keep corpus.txt in the program's working directory.
+
+Enter a prompt, select temperature 1, 2, or 3, and choose whether to save.
+Saved text is appended to the chosen file. Use quit to exit.
+The program adds exactly 50 words. Training removes punctuation and
+lowercases words, so the generated continuation does not contain punctuation.
+Temperature is a simplified approximation: squared counts, raw counts,
+or uniform weights over observed successors. Unknown words use a random
+corpus word. Only the last word of the prompt affects prediction.
+
+Sources:
+CatsAI. Bigram Language Model: The Simplest Language Model, Built by Counting.
+https://catsai.agency/en/learn/llm/4 (accessed December 11, 2026).
