@@ -4,7 +4,6 @@ This project is a C++ command-line program that simulates a basic bigram languag
 
 It shows how word-prediction and autocomplete behavior can be build from scratch using core C++ concepts-classes, functions, frequency counting, search/sort logic, randomness, and file output-making the mechanics behind simple language models concrete and easy to understand without black-box libraries. 
 
-
-(How users can get started with the project)
-
-
+Sources:
+CatsAI. Bigram Language Model: The Simplest Language Model, Built by Counting.
+https://catsai.agency/en/learn/llm/4 (accessed December 11, 2026).
