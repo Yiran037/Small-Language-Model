@@ -7,3 +7,9 @@ It shows how word-prediction and autocomplete behavior can be build from scratch
 Sources:
 CatsAI. Bigram Language Model: The Simplest Language Model, Built by Counting.
 https://catsai.agency/en/learn/llm/4 (accessed December 11, 2026).
+
+zyBooks. CSC 10300: Chapter 9, Section 7 (File Input and Output).
+https://learn.zybooks.com/zybook/CUNYCSC10300BlountSpring2026/chapter/9/section/7 
+
+YouTube. The Strange Math That Predicts (Almost) Anything.
+https://www.youtube.com/watch?v=KZeIEiBrT_w 
