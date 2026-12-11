@@ -1,6 +1,3 @@
-*
-   AI citation: We used ChatGPT to help fix errors and research new methods.
-*/
 #include <iostream>
 #include <fstream>
 #include <sstream>
@@ -128,6 +125,7 @@ int LanguageModel::getWeight(int count, int temperature) const {
 }
 
 string LanguageModel::predict(string word, int temperature) const {
+    // AI citation: ChatGPT helped structure weighted random selection here.
     vector<int> predictions = findPredictions(word);
     if (predictions.empty()) {
         return randomWord();
@@ -163,6 +161,7 @@ void LanguageModel::showStats() const {
 }
 
 int chooseTemperature() {
+    // AI citation: ChatGPT assisted with input validation and cin stream cleanup.
     int choice;
     while (true) {
         cout << "\n1. Focused\n2. Balanced\n3. Creative\nTemperature: ";
@@ -180,6 +179,7 @@ int chooseTemperature() {
 }
 
 bool saveOutput(string output) {
+    // AI citation: ChatGPT helped refine filename suffix handling and append mode.
     string fileName;
     cout << "Enter a file name (without .txt): ";
     getline(cin, fileName);
@@ -239,4 +239,3 @@ int main() {
     }
     return 0;
 }
-
